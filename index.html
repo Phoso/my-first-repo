@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="หน้าแนะนำตัวของ ภูดิศร ทุเรียนงาม">
+    <title>ภูดิศร ทุเรียนงาม</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f8f8f6;
+            --text: #1c1d1a;
+            --muted: #5f635b;
+            --accent: #2f5d3e;
+            --line: #e2e2dc;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 48px 20px 64px;
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: "IBM Plex Sans Thai", sans-serif;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--line);
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .site-name {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 48px;
+            align-items: center;
+            padding: 56px 0;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        .role {
+            margin: 12px 0 0;
+            font-size: 18px;
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .summary {
+            margin: 20px 0 0;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--text);
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent);
+        }
+
+        .btn-secondary {
+            border: 1px solid var(--line);
+            color: var(--text);
+            background-color: #ffffff;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--text);
+        }
+
+        .portrait {
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+            object-position: center 35%;
+            border-radius: 12px;
+            background-color: #e6e6e0;
+            display: block;
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 24px;
+            padding: 40px 0;
+            border-top: 1px solid var(--line);
+        }
+
+        .about h2 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .about p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .about p + p {
+            margin-top: 14px;
+        }
+
+        footer {
+            padding-top: 32px;
+            border-top: 1px solid var(--line);
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 28px 18px 48px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                padding: 36px 0;
+            }
+
+            .portrait-wrap {
+                order: -1;
+                max-width: 280px;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+                gap: 12px;
+                padding: 32px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="site-name">Phudison.</span>
+            <span>ยินดีที่ได้รู้จักครับ</span>
+        </header>
+
+        <main>
+            <section class="hero" aria-labelledby="intro-title">
+                <div>
+                    <h1 id="intro-title">สวัสดีครับ<br>ผมภูดิศร ทุเรียนงาม</h1>
+                    <p class="role">กำลังฝึกฝนเพื่อเป็นนักพัฒนาซอฟต์แวร์</p>
+                    <p class="summary">
+                        เว็บนี้เป็นโปรเจกต์แรกๆ ที่ทำขึ้นเพื่อฝึกเขียนโค้ดและใช้แนะนำตัว
+                        ตอนนี้กำลังเรียนรู้เรื่องการพัฒนาเว็บและการเขียนโปรแกรมเพิ่มเติมครับ
+                    </p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="mailto:phudison2456@gmail.com">ส่งอีเมลคุยกัน</a>
+                        <a class="btn btn-secondary" href="https://github.com/Phoso" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="portrait-wrap">
+                    <img
+                        class="portrait"
+                        src="68d95f65-ea82-43d9-8cae-05c08c5faa83.jpg"
+                        alt="รูปโปรไฟล์ของภูดิศร ทุเรียนงาม"
+                    >
+                </div>
+            </section>
+
+            <section class="about" aria-labelledby="about-title">
+                <h2 id="about-title">เกี่ยวกับผม</h2>
+                <div>
+                    <p>
+                        เวลาว่างชอบลองเขียนโค้ดเล่นๆ แกะดูว่าเว็บหรือโปรแกรมที่ใช้อยู่ทุกวันมันทำงานยังไง
+                        แล้วก็ค่อยๆ เก็บสกิลไปทีละอย่างครับ
+                    </p>
+                    <p>
+                        ถ้ามีคำแนะนำเรื่องการคอมพิวเตอร์ หรืออยากชวนคุยแลกเปลี่ยนกัน ทักมาทางอีเมลด้านบนได้เลยนะครับ
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            © 2026 ภูดิศร ทุเรียนงาม
+        </footer>
+    </div>
+</body>
+</html>
